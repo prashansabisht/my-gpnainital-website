@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NSS & NCC Registration - Govt Polytechnic Nainital</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    .form-section {
+      margin-top: 40px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      background-color: #fafafa;
+    }
+
+    .form-section h3 {
+      margin-bottom: 15px;
+      color: #007BFF;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+
+    button {
+      margin-top: 20px;
+      background-color: #28a745;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Government Polytechnic Nainital</h2>
+    <p style="text-align:center;">NSS & NCC Registration Form</p>
+
+    <!-- NSS FORM -->
+    <div class="form-section">
+      <h3>NSS Registration Form</h3>
+      <form id="nssForm">
+        <label for="nss-name">Full Name:</label>
+        <input type="text" id="nss-name" required>
+
+        <label for="nss-roll">Roll Number:</label>
+        <input type="text" id="nss-roll" required>
+
+        <label for="nss-branch">Branch:</label>
+        <input type="text" id="nss-branch" required>
+
+        <label for="nss-year">Year:</label>
+        <select id="nss-year" required>
+          <option value="">Select Year</option>
+          <option>1st Year</option>
+          <option>2nd Year</option>
+          <option>3rd Year</option>
+        </select>
+
+        <label for="nss-reason">Why do you want to join NSS?</label>
+        <textarea id="nss-reason" rows="4"></textarea>
+
+        <button type="submit">Submit NSS Form</button>
+      </form>
+    </div>
+
+    <!-- NCC FORM -->
+    <div class="form-section">
+      <h3>NCC Registration Form</h3>
+      <form id="nccForm">
+        <label for="ncc-name">Full Name:</label>
+        <input type="text" id="ncc-name" required>
+
+        <label for="ncc-roll">Roll Number:</label>
+        <input type="text" id="ncc-roll" required>
+
+        <label for="ncc-branch">Branch:</label>
+        <input type="text" id="ncc-branch" required>
+
+        <label for="ncc-year">Year:</label>
+        <select id="ncc-year" required>
+          <option value="">Select Year</option>
+          <option>1st Year</option>
+          <option>2nd Year</option>
+          <option>3rd Year</option>
+        </select>
+
+        <label for="ncc-physical">Are you physically fit for drills?</label>
+        <select id="ncc-physical" required>
+          <option value="">Select</option>
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+
+        <button type="submit">Submit NCC Form</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // NSS Form Submission
+    document.getElementById("nssForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("nss-name").value;
+      alert("Thank you, " + name + "! Your NSS registration has been submitted.");
+      this.reset();
+    });
+
+    // NCC Form Submission
+    document.getElementById("nccForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("ncc-name").value;
+      alert("Thank you, " + name + "! Your NCC registration has been submitted.");
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
